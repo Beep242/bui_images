@@ -50,7 +50,7 @@ const images = [
 // Populate gallery
 images.forEach(id => {
     const img = document.createElement('img');
-    img.src = "images/" + id + ".png";
+    img.src = "images/gmod/" + id + ".png";
     img.alt = id;
     gallery.appendChild(img);
 
